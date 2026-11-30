@@ -1,0 +1,17 @@
+# --- Данные: никогда не коммитим ---
+samples/*
+!samples/.gitkeep
+schema/*
+!schema/.gitkeep
+generated/*
+!generated/.gitkeep
+profiles/
+allowlist.txt
+
+# --- IDE и сборка ---
+.idea/
+*.iml
+out/
+target/
+*.class
+.DS_Store
